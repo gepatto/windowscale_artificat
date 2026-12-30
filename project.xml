@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<project>
+	
+	<meta title="WindowScale Artifact" package="nl.gepatto.windowscaleartifact" version="1.0.0" company="gepatto" />
+	<app main="Main" path="Export" file="WindowScaleArtifact" />
+	
+	<source path="Source" />
+	
+	<haxelib name="openfl" />
+	
+	<assets path="Assets" rename="assets" />
+
+	<window id="0" title="Main Window" 		width="1024" height="768"  background="#222222" resizable="true" allow-high-dpi="false"/> 
+	<window id="1" title="Secondary Window"  width="1366" height="768"  background="#444444" resizable="true" allow-high-dpi="false" />
+	
+</project>

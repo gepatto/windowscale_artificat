@@ -1,3 +1,7 @@
 .haxelib/
 .haxelsp/recording/
 dump/
+export
+Export
+*.code-workspace
+*.vscode
